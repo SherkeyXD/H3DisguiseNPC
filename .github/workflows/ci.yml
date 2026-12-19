@@ -20,8 +20,8 @@ jobs:
         with:
           dotnet-version: "10.0.x"
 
-      - name: Publish BydTools.CLI
-        run: dotnet publish -c Release -r win-x64 -o ./publish
+      - name: Publish H3DisguiseNPC
+        run: dotnet publish H3DisguiseNPC.csproj -c Release -r win-x64 -o ./publish
 
       - name: Clean up unnecessary files
         run: |

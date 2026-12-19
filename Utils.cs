@@ -1,17 +1,9 @@
 using System.Diagnostics;
 
-public static class Utils
-{
-    public static string ToLiteralByteArrayString(this byte[] bytes)
-    {
-        string text = "";
-        foreach (byte b in bytes)
-        {
-            text = text + b.ToString("X2") + " ";
-        }
-        return text.TrimEnd(' ');
-    }
+namespace H3DisguiseNPC;
 
+internal static class Utils
+{
     public static Process GetProcess(string processName)
     {
         return Process.GetProcessesByName(processName)[0];
